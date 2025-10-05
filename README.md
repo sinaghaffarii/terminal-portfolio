@@ -33,14 +33,6 @@ Blog Post: https://sina.dev/blog/posts/how-do-i-develop-my-terminal-portfolio-we
 **Testing** - [Vitest](https://vitest.dev/), [React Testing Library](https://testing-library.com/)
 **Deployment** - [Netlify](https://app.netlify.com/)
 
-## Multiple Themes
-
-<a href="https://www.jinno.app/redirect?from=sinaghaffarii&redirect=libary&libName=terminal-portfolio&componentName=App&libCreator=sinaghaffarii" target="_blank" rel="noopener noreferrer">Demo - Dark theme</a><br/>
-<a href="https://www.jinno.app/redirect?from=sinaghaffarii&redirect=libary&libName=terminal-portfolio&componentName=AppLight&libCreator=sinaghaffarii" target="_blank" rel="noopener noreferrer">Demo - light theme</a><br/>
-<a href="https://www.jinno.app/redirect?from=sinaghaffarii&redirect=libary&libName=terminal-portfolio&componentName=AppBlue&libCreator=sinaghaffarii" target="_blank" rel="noopener noreferrer">Demo - blue-matrix theme</a><br/>
-<a href="https://www.jinno.app/redirect?from=sinaghaffarii&redirect=libary&libName=terminal-portfolio&componentName=AppEspresso&libCreator=sinaghaffarii" target="_blank" rel="noopener noreferrer">Demo - espresso theme</a><br/>
-<a href="https://www.jinno.app/redirect?from=sinaghaffarii&redirect=libary&libName=terminal-portfolio&componentName=AppGreen&libCreator=sinaghaffarii" target="_blank" rel="noopener noreferrer">Demo - green-goblin theme</a><br/>
-<a href="https://www.jinno.app/redirect?from=sinaghaffarii&redirect=libary&libName=terminal-portfolio&componentName=AppUbuntu&libCreator=sinaghaffarii" target="_blank" rel="noopener noreferrer">Demo - ubuntu theme</a><br/>
 
 Currently, this website supports 6 themes. Type `themes` in the terminal for more info.
 ![terminal-portfolio-themes](https://user-images.githubusercontent.com/53733092/194221801-94f1c28b-4865-4b7f-a73e-d41132519bea.png)
