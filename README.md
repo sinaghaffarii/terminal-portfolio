@@ -12,7 +12,7 @@ Blog Post: https://sina.dev/blog/posts/how-do-i-develop-my-terminal-portfolio-we
 
 ## Demo
 
-<a href="https://www.jinno.app/redirect?from=sinaghaffarii&redirect=libary&libName=terminal-portfolio&componentName=App&libCreator=sinaghaffarii" target="_blank" rel="noopener noreferrer">Demo - try it in your editor</a>
+<a href="https://terminal-portfolio-sina.vercel.app/" target="_blank" rel="noopener noreferrer">Demo - try it in your editor</a>
 
 ## Features
 
@@ -85,4 +85,4 @@ Here are some inspiration for this kind of terminal website. Only some features 
 
 ## Author
 
-- [@sinaghaffarii](https://sina.dev)
+- [@sinaghaffarii](https://terminal-portfolio-sina.vercel.app/)
